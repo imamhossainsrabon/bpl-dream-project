@@ -1,8 +1,9 @@
-import React from "react";
+import React, { useState } from "react";
 import Gradient from "../assets/bg-shadow.png";
 import HeroImage from "../assets/banner-main.png";
 
 const Banner = () => {
+    
   return (
     <div
       className={`cus-container rounded-3xl bg-[#131313] min-h-[545px] relative overflow-hidden`}

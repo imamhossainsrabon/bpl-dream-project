@@ -1,0 +1,102 @@
+
+[
+  {
+    "id": 1,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakib_Al_Hasan_(1).jpg",
+    "rating": 4.9,
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Slow-Left-Arm-Orthodox",
+    "price": 48000
+  },
+  {
+    "id": 2,
+    "name": "Mushfiqur Rahim",
+    "country": "Bangladesh",
+    "role": "Wicket-Keeper",
+    "image": "https://www.wisden.com/static-assets/images/players/3693.png?v=23.77",
+    "rating": 4.8,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Not Applicable",
+    "price": 45000
+  },
+  {
+    "id": 3,
+    "name": "Litton Das",
+    "country": "Bangladesh",
+    "role": "Wicket-Keeper",
+    "image": "https://www.wisden.com/static-assets/images/players/63206.png?v=23.77",
+    "rating": 4.7,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Offbreak",
+    "price": 42000
+  },
+  {
+    "id": 4,
+    "name": "Taskin Ahmed",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "image": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/6122/58314.png",
+    "rating": 4.8,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Fast",
+    "price": 40000
+  },
+  {
+    "id": 5,
+    "name": "Mustafizur Rahman",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "image": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/6122/63881.png",
+    "rating": 4.9,
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Left-Arm-Fast-Medium",
+    "price": 46000
+  },
+  {
+    "id": 6,
+    "name": "Mehidy Hasan Miraz",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "image": "https://wisden.com/static-assets/images/players/63875.png?v=23.28",
+    "rating": 4.7,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Offbreak",
+    "price": 38000
+  },
+  {
+    "id": 7,
+    "name": "Najmul Hossain Shanto",
+    "country": "Bangladesh",
+    "role": "Batter",
+    "image": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/6122/63872.png",
+    "rating": 4.6,
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Offbreak",
+    "price": 39000
+  },
+  {
+    "id": 8,
+    "name": "Towhid Hridoy",
+    "country": "Bangladesh",
+    "role": "Batter",
+    "image": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/6122/67719.png",
+    "rating": 4.6,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Offbreak",
+    "price": 35000
+  },
+  {
+    "id": 9,
+    "name": "Rishad Hossain",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "image": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/6122/70203.png",
+    "rating": 4.5,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Legbreak",
+    "price": 32000
+  }
+]
