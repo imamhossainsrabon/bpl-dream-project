@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sora:wght@100..800&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+.cus-container{
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+*{
+  font-family: "Sora", sans-serif;
+}
+
+.cus-inter-font{
+  font-family: "Inter", sans-serif;
+}
