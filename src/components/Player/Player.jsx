@@ -1,15 +1,18 @@
-import React from 'react';
+import React, { useState } from 'react';
 import flag from '../../assets/flag.png';
 import { FaFlag, FaUser } from 'react-icons/fa';
 
 
-const Player = ({player, coins, setCoins, playerSelected, setPlayerSelected}) => {
-
+const Player = ({player, coins, setCoins, selectedPlayer, setSelectedPlayer}) => {
+const [isSelected, setIsSelected] = useState(false);
     console.log(player);
     const handleChoosePlayer = (player)=>{
         if(coins > player.price){
             setCoins(coins - player.price)
-            
+            setIsSelected(true)
+            setSelectedPlayer([...selectedPlayer, player])
+        }else{
+            alert('Not enough money to purchase the player')
         }
     }
 
@@ -36,7 +39,12 @@ const Player = ({player, coins, setCoins, playerSelected, setPlayerSelected}) =>
             </div>
             <div className='flex justify-between items-center'>
                 <p className='font-semibold text-[16px] leading-[100%] tracking-[0%] text-[#131313]'>${price}</p>
-                <button onClick={()=> handleChoosePlayer(player)}  className='btn'>Choose Player</button>
+                <button 
+                    onClick={()=> handleChoosePlayer(player)} 
+                    disabled={isSelected}  
+                    className='btn'>
+                    {isSelected ? 'Selected' : 'Choose Player'}
+                </button>
             </div>
             
         </div>

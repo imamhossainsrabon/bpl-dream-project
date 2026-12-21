@@ -3,12 +3,8 @@ import './App.css'
 import Navbar from './components/Navbar'
 import Banner from './components/Banner'
 import Players from './components/Players/Players'
-
+const playersPromise = fetch('./players.json').then(res => res.json())
 function App() {
-
-  
-    const playersPromise = fetch('./players.json').then(res => res.json())
-
     const [coins, setCoins] = useState(500000)
 
 
