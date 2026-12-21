@@ -1,18 +1,22 @@
 import React, { useState } from 'react';
 import flag from '../../assets/flag.png';
 import { FaFlag, FaUser } from 'react-icons/fa';
+import { toast } from 'react-toastify';
 
 
 const Player = ({player, coins, setCoins, selectedPlayer, setSelectedPlayer}) => {
 const [isSelected, setIsSelected] = useState(false);
-    console.log(player);
+    const isSelectedPlayerin = selectedPlayer.some(sPlayer => sPlayer.name === player.name)
+    console.log(isSelectedPlayerin, 'isSelectedPlayerin');
     const handleChoosePlayer = (player)=>{
         if(coins > player.price){
             setCoins(coins - player.price)
             setIsSelected(true)
             setSelectedPlayer([...selectedPlayer, player])
+            toast.success(`${player.name} is successfully Purchased`)
         }else{
             alert('Not enough money to purchase the player')
+            toast.error('Not enough money to purchase the player')
         }
     }
 
@@ -41,7 +45,7 @@ const [isSelected, setIsSelected] = useState(false);
                 <p className='font-semibold text-[16px] leading-[100%] tracking-[0%] text-[#131313]'>${price}</p>
                 <button 
                     onClick={()=> handleChoosePlayer(player)} 
-                    disabled={isSelected}  
+                    disabled={isSelected || isSelectedPlayerin}  
                     className='btn'>
                     {isSelected ? 'Selected' : 'Choose Player'}
                 </button>

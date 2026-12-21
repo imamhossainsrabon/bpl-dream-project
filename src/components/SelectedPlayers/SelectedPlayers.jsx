@@ -1,5 +1,6 @@
 import React from 'react';
 import { MdDelete } from 'react-icons/md';
+import { toast } from 'react-toastify';
 
 const SelectedPlayers = ({selectedPlayer, setSelectedPlayer , coins, setCoins}) => {
     console.log(selectedPlayer);
@@ -7,6 +8,7 @@ const SelectedPlayers = ({selectedPlayer, setSelectedPlayer , coins, setCoins}) 
         const filteredPlayers = selectedPlayer.filter(filterPlayer=> filterPlayer.name != deletedPlayer.name)
         setSelectedPlayer(filteredPlayers)
         setCoins(coins + deletedPlayer.price)
+        toast.error(`${deletedPlayer.name} is cancelled successfully`)
     }
     return (
         <div className='w-full space-y-6'>
